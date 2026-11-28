@@ -1,0 +1,1 @@
+export default function ResetPasswordPage(){return <main className="flex min-h-screen items-center justify-center px-6"><div className="card w-full max-w-md p-8"><h1 className="text-2xl font-bold">Reset password</h1><p className="mt-3 text-slate-400">Supabase will handle password updates after the recovery link is opened.</p></div></main>;}
